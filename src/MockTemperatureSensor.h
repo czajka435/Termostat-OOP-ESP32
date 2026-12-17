@@ -14,6 +14,6 @@ public:
     ~MockTemperatureSensor() = default;
     bool begin() override;
     float readTemperature() override;
-    void setHeaterPower(float power);
+    void setHeaterPower(float power);   
 };
 #endif // MOCK_TEMPERATURE_SENSOR_H

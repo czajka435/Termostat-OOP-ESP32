@@ -5,7 +5,7 @@
 class PIDController : public TemperatureController
 {
 private:
-    float ki, kp, kd;
+    float kp, ki, kd;
     float min_output, max_output;
     float integral, prev_error;
     unsigned long last_time;    
